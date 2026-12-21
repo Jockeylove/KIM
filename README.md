@@ -104,3 +104,17 @@ Repeat for MATH500 and AIME24. Disagreements are reported for inspection;
 the audit does not replace Qwen judgments or change the reported protocol.
 Tool-Star code and benchmark data are not redistributed here and retain their
 respective licenses and terms.
+
+## Citation
+
+If you find KIM useful, please cite our [ICLR 2027 paper](https://openreview.net/forum?id=LECCqVT5Sw):
+
+```bibtex
+@inproceedings{zhou2027keep,
+  title     = {Keep It in Mind: Implicit Memory via Latent-Space Knowledge Augmentation},
+  author    = {Zhou, Caishen and Bai, Xuefeng and Ruan, Ning and Zhou, Xun and Chen, Kehai},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=LECCqVT5Sw}
+}
+```
